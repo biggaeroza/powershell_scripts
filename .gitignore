@@ -1,0 +1,4 @@
+# Logs, transcripts and local settings
+*.log
+*.transcript.txt
+*.local.ps1
